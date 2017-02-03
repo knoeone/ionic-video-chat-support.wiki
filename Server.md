@@ -2,6 +2,8 @@ The backend requires [Node.js](https://nodejs.org/) and [MongoDB](https://www.mo
 
 **To get started, you only need to follow the local setup instructions.** You can Setup a remote server for production later.
 
+---
+
 ### Local Setup
 
 1. Download and install MongoDB for your platform
