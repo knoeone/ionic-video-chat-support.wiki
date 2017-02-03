@@ -14,6 +14,8 @@ ionic state restore
 ionic resources
 ```
 
+You should now have what you need to develop locally using the `ionic serve` command.
+
 ---
 
 ### iOS
@@ -36,6 +38,7 @@ ionic resources
 7. Build!
 8.  If you run into any issues complaining about bridge headers, or swift versions, you may want to check out the [iosrtc build instructions](https://github.com/eface2face/cordova-plugin-iosrtc/blob/master/docs/Building.md).
 
+---
 
 ### Android
 
