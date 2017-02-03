@@ -3,7 +3,7 @@ http://market.ionic.io/starters/whatsapp-viber-video-text-chat-full-app
 
 ---
 
-### If you have already purchased this package, please see [Setup](setup) to get started.
+#### If you have already purchased this package, please see [Setup](setup) to get started.
 
 ---
 
