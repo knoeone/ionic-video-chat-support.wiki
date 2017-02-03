@@ -26,7 +26,9 @@ ionic resources
   - **Later**
 5. Select your team for your provisioning profile
 6. Make sure there are 3 **Privacy** Entries in your Info.plist. If not, add the following 3 entries with a text description.
-  - **NSCameraUsageDescription**, **NSContactsUsageDescription** and **NSMicrophoneUsageDescription**.
+  1. **NSCameraUsageDescription**
+  2. **NSContactsUsageDescription**
+  3. **NSMicrophoneUsageDescription**
 7. Build!
 8.  If you run into any issues complaining about bridge headers, or swift versions, you may want to check out the [iosrtc build instructions](https://github.com/eface2face/cordova-plugin-iosrtc/blob/master/docs/Building.md).
 
