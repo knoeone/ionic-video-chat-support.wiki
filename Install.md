@@ -1,6 +1,6 @@
 ## Development Setup
 
-iOS does not support [WebRTC](https://webrtc.org/) natively, we we use the [cordova-plugin-iosrtc](https://github.com/eface2face/cordova-plugin-iosrtc) plugin. If you run into any issues complaining about bridge headers, or swift versions, you may want to check out their documented on building.
+iOS and Android do not support [WebRTC](https://webrtc.org/) natively, we we use the plugins [cordova-plugin-iosrtc](https://github.com/eface2face/cordova-plugin-iosrtc) for iOS, and [cordova-plugin-crosswalk-webview](https://github.com/crosswalk-project/cordova-plugin-crosswalk-webview) for Android.
 
 ### Install packages
 
@@ -28,6 +28,7 @@ ionic resources
 6. Make sure there are 3 **Privacy** Entries in your Info.plist. If not, add the following 3 entries with a text description.
   - **NSCameraUsageDescription**, **NSContactsUsageDescription** and **NSMicrophoneUsageDescription**.
 7. Build!
+8.  If you run into any issues complaining about bridge headers, or swift versions, you may want to check out the [iosrtc build instructions](https://github.com/eface2face/cordova-plugin-iosrtc/blob/master/docs/Building.md).
 
 
 ### Android
@@ -38,12 +39,13 @@ ionic resources
   ionic platform add android
   ionic build android
   ```
-1. Add the following lines to your **platforms/android/AndroidManifest.xml**
+2. Add the following lines to your **platforms/android/AndroidManifest.xml**
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.CAMERA" />
 <uses-permission android:name="android.permission.RECORD_AUDIO" />
 ```
+3. Build!
 
 
 ## Server Setup
