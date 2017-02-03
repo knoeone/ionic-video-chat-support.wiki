@@ -1,8 +1,8 @@
-# Development Setup
+## Development Setup
 
 iOS does not support [WebRTC](https://webrtc.org/) natively, we we use the [cordova-plugin-iosrtc](https://github.com/eface2face/cordova-plugin-iosrtc) plugin. If you run into any issues complaining about bridge headers, or swift versions, you may want to check out their documented on building.
 
-## Install packages
+### Install packages
 
 Adding and removing iOS twice is necessary to get all the Xcode settings right.
 
@@ -12,7 +12,7 @@ ionic state restore
 ionic resources
 ```
 
-## iOS
+### iOS
 
 1. Run the following in terminal
   ```
@@ -30,7 +30,7 @@ ionic resources
 7. Build!
 
 
-## Android
+### Android
 
 1. Run the following in terminal
   ```
@@ -46,11 +46,11 @@ ionic resources
 ```
 
 
-# Server Setup
+## Server Setup
 
 The backend requires [Node.js](https://nodejs.org/) and [MongoDB](https://www.mongodb.com/). While developing, you will likely want a local development environment, and when publishing, you will likely want it hosted. While there are many ways to setup either, where are 2 of the easiest.
 
-## Local Setup
+### Local Setup
 
 1. Download and install MongoDB for your platform
   - if you are using brew, enter `brew install mongodb` into the terminal
@@ -60,7 +60,7 @@ The backend requires [Node.js](https://nodejs.org/) and [MongoDB](https://www.mo
 4. Type `npm start` in the terminal to start the server
 
 
-## Remote server setup
+### Remote server setup
 
 The easiest way to get rolling with a server is to deploy to Heroku.
 
@@ -73,6 +73,6 @@ The easiest way to get rolling with a server is to deploy to Heroku.
 7. Once you visit the app in heroku it should be setup!
 
 
-# App setup
+## App setup
 
 1. Edit `src/app/config.js` and enter the url of your socket server
