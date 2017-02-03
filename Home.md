@@ -1,4 +1,9 @@
-### For documentation on setting up your app and getting started, please see [Setup](setup).
+### This documentation is for
+http://market.ionic.io/starters/whatsapp-viber-video-text-chat-full-app
+
+---
+
+### If you have already purchased this package, please see [Setup](setup) to get started.
 
 ---
 
