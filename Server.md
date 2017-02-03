@@ -3,9 +3,9 @@ The backend requires [Node.js](https://nodejs.org/) and [MongoDB](https://www.mo
 ### Local Setup
 
 1. Download and install MongoDB for your platform
-  - if you are using brew, enter `brew install mongodb` into the terminal
-  - if not, see [https://www.mongodb.com/download-center]
-  - run `mongod` when you have it installed
+  - If you are using brew, enter `brew install mongodb` into the terminal
+  - If not, (Download and install it from their website)[https://www.mongodb.com/download-center]
+  - Run `mongod` when you have it installed
 2. You probably already have Node.js, but [Install](https://nodejs.org/en/download/) it if you don't
 3. Go to the **ionic-video-chat-server** directory and type `npm install` into the terminal
 4. Type `npm start` in the terminal to start the server
