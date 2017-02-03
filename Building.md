@@ -2,19 +2,23 @@
 
 iOS and Android do not support [WebRTC](https://webrtc.org/) natively, we we use the plugins [cordova-plugin-iosrtc](https://github.com/eface2face/cordova-plugin-iosrtc) for iOS, and [cordova-plugin-crosswalk-webview](https://github.com/crosswalk-project/cordova-plugin-crosswalk-webview) for Android.
 
+---
+
 ### Install packages
 
-Adding and removing iOS twice is necessary to get all the Xcode settings right.
+All of the node packages and cordova plugins will be installed. Please make sure you are running a newer version of Ionic CLI, as this package **requires Ionic 2.0**. You can check this by running `ionic info` in the terminal. Once you are sure you have the right versions, enter the below into terminal.
 
-```sh
+```bash
 npm install
 ionic state restore
 ionic resources
 ```
 
+---
+
 ### iOS
 
-1. Run the following in terminal
+1. Run the following in terminal. Adding and removing it twice is necessary to get all the settings right.
   ```
   ionic platform remove ios
   ionic platform add ios
@@ -35,7 +39,7 @@ ionic resources
 
 ### Android
 
-1. Run the following in terminal
+1. Run the following in terminal. Adding and removing it twice is necessary to get all the settings right.
   ```sh
   ionic platform remove android
   ionic platform add android
