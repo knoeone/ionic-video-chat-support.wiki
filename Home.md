@@ -1,4 +1,4 @@
-For documents on setting up your app and getting started, please see [Setup](setup)
+For documents on setting up your app and getting started, please see [Setup](setup).
 
 ---
 
