@@ -1,4 +1,4 @@
-**This version is for Ionic 2. For the Ionic 1 version, go here https://market.ionic.io/starters/video-and-text-chat-app-backend**
+For documents on setting up your app and getting started, please see [Setup](setup)
 
 ---
 
