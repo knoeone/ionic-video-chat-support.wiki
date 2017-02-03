@@ -21,6 +21,7 @@ You should now have what you need to develop locally using the `ionic serve` com
 ### iOS
 
 1. Run the following in terminal. Adding and removing it twice is necessary to get all the settings right.
+
   ```
   ionic platform remove ios
   ionic platform add ios
@@ -43,6 +44,7 @@ You should now have what you need to develop locally using the `ionic serve` com
 ### Android
 
 1. Run the following in terminal. Adding and removing it twice is necessary to get all the settings right.
+
   ```sh
   ionic platform remove android
   ionic platform add android
