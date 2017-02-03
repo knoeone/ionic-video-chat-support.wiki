@@ -1,5 +1,3 @@
-### Change Log
-
 **v2.1.2** - 2017/02/03
 - Fixed an issue with android video not playing.
 - Updated android docs
