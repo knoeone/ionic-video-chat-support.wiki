@@ -1,5 +1,7 @@
 The backend requires [Node.js](https://nodejs.org/) and [MongoDB](https://www.mongodb.com/). While developing, you will likely want a local development environment, and when publishing, you will likely want it hosted. While there are many ways to setup either, where are 2 of the easiest.
 
+**To get started, you only need to follow the local setup instructions.** You can Setup a remote server for production later.
+
 ### Local Setup
 
 1. Download and install MongoDB for your platform
@@ -10,6 +12,8 @@ The backend requires [Node.js](https://nodejs.org/) and [MongoDB](https://www.mo
 3. Go to the **ionic-video-chat-server** directory and type `npm install` into the terminal
 4. Type `npm start` in the terminal to start the server
 
+
+---
 
 ### Remote server setup
 
