@@ -35,6 +35,7 @@ You should now have what you need to develop locally using the `ionic serve` com
   1. **NSCameraUsageDescription**
   2. **NSContactsUsageDescription**
   3. **NSMicrophoneUsageDescription**
+  4. **NSPhotoLibraryUsageDescription**
 7. Build!
 8.  If you run into any issues complaining about bridge headers, or swift versions, you may want to check out the [iosrtc build instructions](https://github.com/eface2face/cordova-plugin-iosrtc/blob/master/docs/Building.md).
 
