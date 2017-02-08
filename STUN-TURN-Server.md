@@ -1,1 +1,3 @@
 In order to communicate with some devices outside of your network, you may need STUN/TURN servers. You have s few options here like using [Twilio](https://www.twilio.com/stun-turn), setting up your own [coturn](https://github.com/coturn/coturn) server, but the easiest way to go is to visit [numb.viagenie.ca](http://numb.viagenie.ca/) and get a free server.
+
+Once you have that installed, modify your **services/call.ts** or **app/config.ts** for the ice servers, depending on which release you are using.
