@@ -31,7 +31,7 @@ You should now have what you need to develop locally using the `ionic serve` com
 3. Open your project in Xcode
 4. When it asks **Convert to Current Swift Syntax** answer **Later**
 5. Select your team for your provisioning profile
-6. Make sure there are 3 **Privacy** Entries in your Info.plist. If not, add the following 3 entries with a text description.
+6. Make sure there are 4 **Privacy** Entries in your Info.plist. If not, add the following 3 entries with a text description.
   1. **NSCameraUsageDescription**
   2. **NSContactsUsageDescription**
   3. **NSMicrophoneUsageDescription**
