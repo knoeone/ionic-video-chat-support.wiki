@@ -1,3 +1,8 @@
+**v2.2.0** - 2017/02/08
+- Added image attachments
+- Added video attachments
+- Added markdown support
+
 **v2.1.2** - 2017/02/03
 - Fixed an issue with android video not playing.
 - Updated android docs
