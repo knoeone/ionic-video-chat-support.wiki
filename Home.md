@@ -7,7 +7,7 @@ http://market.ionic.io/starters/whatsapp-viber-video-text-chat-full-app
 
 ---
 
-Please [open a new issue](https://github.com/devin-la/ionic-video-chat-v2-issues/issues) if you have any questions or problems.
+Please [open a new issue](https://github.com/devin-la/ionic-video-chat-support/issues) if you have any questions or problems.
 
 ---
 
