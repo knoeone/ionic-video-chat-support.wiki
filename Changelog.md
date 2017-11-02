@@ -1,4 +1,4 @@
-**v3.0.0-beta1** - 2017/11/02
+**v3.0.0** - 2017/11/02
 - Upgraded iosrtc to Swift 3
 - Updated to Ionic 3
 - Added iOS 11 support
