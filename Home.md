@@ -11,7 +11,7 @@ Please [open a new issue](https://github.com/devin-la/ionic-video-chat-support/i
 
 ---
 
-**Ionic Video Chat** is a fully functional real time Video and Group Text chat app similar to **Viber** or **WhatsApp**. It has full multi-platform support for iOS, Android, macOS, Windows, and Linux built using **Ionic 2**.
+**Ionic Video Chat** is a fully functional real time Video and Group Text chat app similar to **Viber** or **WhatsApp**. It has full multi-platform support for iOS, Android, macOS, Windows, and Linux built using **Ionic 3**.
 
 It comes with a complete backend in **Node.js** and **MongoDB** for user management and chat history features utilizing **WebRTC** for direct peer to peer secure communication.
 
