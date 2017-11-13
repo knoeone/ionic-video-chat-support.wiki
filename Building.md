@@ -45,9 +45,10 @@ You should now have what you need to develop locally using the `ionic serve` com
 1. Run the following in terminal. Adding and removing it twice is necessary to get all the settings right.
 
   ```sh
-  ionic platform remove android
-  ionic platform add android
-  ionic build android
+  ionic cordova platform remove android
+  ionic cordova platform add android
+  ionic cordova resources android
+  ionic cordova build android
   ```
 2. Add the following lines to your **platforms/android/AndroidManifest.xml**
   
