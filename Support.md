@@ -1,6 +1,6 @@
 ### Issues
 
-Please submit an issue here https://github.com/devin-la/ionic-video-support/issues if there are any problems or feature requests.
+Please submit an issue here https://github.com/devin-la/ionic-video-chat-support/issues if there are any problems or feature requests.
 
 
 ### Contributing
